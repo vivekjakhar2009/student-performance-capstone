@@ -1,0 +1,18 @@
+VALIDATION REPORT
+Rows checked: 600
+
+PASSED  -  No missing values
+PASSED  -  No duplicate rows
+PASSED  -  student_id is unique
+PASSED  -  age between 15 and 40
+PASSED  -  attendance between 0 and 100
+PASSED  -  study hours between 0 and 16
+PASSED  -  sleep hours between 0 and 24
+PASSED  -  marks between 0 and 100
+PASSED  -  assignments between 0 and 10
+PASSED  -  gender is Male/Female
+PASSED  -  course is BCA/BBA/BCom/BSc
+PASSED  -  Yes/No columns are valid
+PASSED  -  result is Pass/Fail
+
+Total rules: 13, failed: 0

@@ -1,0 +1,7 @@
+run_id,time,model,parameters,accuracy,precision,recall,f1_score
+1,2026-11-28 11:15:58,Logistic Regression,C=1.0,0.875,0.907,0.9176,0.9123
+2,2026-11-28 11:15:58,Logistic Regression,C=0.1,0.8833,0.8989,0.9412,0.9195
+3,2026-11-28 11:15:58,Decision Tree,max_depth=3,0.7833,0.8554,0.8353,0.8452
+4,2026-11-28 11:15:58,Decision Tree,max_depth=6,0.775,0.8085,0.8941,0.8492
+5,2026-11-28 11:15:58,Random Forest,"n_estimators=100, max_depth=5",0.8167,0.8247,0.9412,0.8791
+6,2026-11-28 11:15:58,Random Forest,"n_estimators=200, max_depth=8",0.8333,0.8421,0.9412,0.8889
